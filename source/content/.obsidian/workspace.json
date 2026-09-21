@@ -4,21 +4,17 @@
     "type": "split",
     "children": [
       {
-        "id": "ad86c4bd19168f96",
+        "id": "c962a9ac72deaa93",
         "type": "tabs",
         "children": [
           {
-            "id": "929f9e895df9c058",
+            "id": "ee663e18c58bf7dc",
             "type": "leaf",
             "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Linear Algebra I/1. Complex Numbers 3.md",
-                "mode": "source",
-                "source": false
-              },
+              "type": "empty",
+              "state": {},
               "icon": "lucide-file",
-              "title": "1. Complex Numbers 3"
+              "title": "New tab"
             }
           }
         ]
@@ -172,8 +168,10 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "929f9e895df9c058",
+  "active": "b77831b90dd9f87b",
   "lastOpenFiles": [
+    "Untitled 1.base",
+    "Linear Algebra I/1. Complex Numbers 3.md",
     "Linear Algebra I/1. Complex Numbers 2.md",
     "Linear Algebra I/1. Complex Numbers 1.md",
     "Computational Mathematics/1. Linear Programming and the Simplex Method 1.md",
@@ -198,15 +196,12 @@
     "Calculus I/1. Functions 3.md",
     "Calculus I/1. Functions 2.md",
     "Calculus I/1. Functions 1.md",
-    "Linear Algebra II/1. Groups 4.md",
-    "Linear Algebra II/1. Groups 3.md",
     "Untitled.base",
     "Computational Mathematics",
     "Calculus II",
     "Programming II",
     "Linear Algebra II",
     "Untitled 2.base",
-    "Untitled 1.base",
     "Pasted image 20251121135412.png",
     "Pasted image 20251009115543.png",
     "Pasted image 20251009114502.png",
