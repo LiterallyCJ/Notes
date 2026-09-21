@@ -1,3 +1,13 @@
 {
-  "catppuccin-theme-settings@@catppuccin-theme-dark": "ctp-macchiato"
+  "catppuccin-theme-settings@@catppuccin-theme-dark": "ctp-macchiato",
+  "obsidian-transparent@@preset-mode": "preset-true-glass",
+  "obsidian-transparent@@glass-opacity": 0.28,
+  "obsidian-transparent@@background-blur": 36,
+  "obsidian-transparent@@settings-blur": 29,
+  "obsidian-transparent@@ui-blur": 14,
+  "obsidian-transparent@@bg-tint-color": "#C6A0F6",
+  "obsidian-transparent@@bg-tint-opacity": 0.15,
+  "obsidian-transparent@@bg-type": "bg-auto",
+  "obsidian-transparent@@gradient-from": "#F0C6C6",
+  "obsidian-transparent@@gradient-to": "#F5C0E7"
 }

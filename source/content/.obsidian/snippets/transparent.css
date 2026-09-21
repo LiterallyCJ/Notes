@@ -1,0 +1,210 @@
+/* variables */
+:root {
+  --blur-window: blur(5px) saturate(105%) brightness(110%);
+  --blur-overlay: blur(25px) saturate(140%) brightness(80%);
+}
+  /* translucent window (incompatible with backdrop filter) */
+body.is-translucent {
+  --blur-window: none !important;
+  --blur-overlay: none !important;
+}
+.theme-dark {
+  --glass-window: rgba(0,0,0,0.3);
+  --glass-modal: rgba(25,29,36,0.4);
+  --glass-menu: rgba(0,0,0,0.6);
+
+  --text-normal: rgba(255,255,255,1);
+  --text-muted: rgba(255,255,255,0.68);
+  --text-faint: rgba(255,255,255,0.25);
+  
+  --text-muted-inactive: rgba(255,255,255,0.5);
+  
+  --dropdown-color: rgba(20,20,20,1);
+  
+  --modal-boost: rgba(0,0,0,0.7);
+  
+  --background-modifier-hover: rgba(255,255,255,0.05);
+  --interactive-hover: rgba(255,255,255,0.01);
+  --interactive-normal: rgba(0,0,0,0.25);
+}
+.theme-light {
+  --glass-window: rgba(225,240,255,0.15);
+  --glass-modal: rgba(225,240,255,0.3);
+  --glass-menu: rgba(225,240,255,0.6);
+  
+  --text-normal: rgba(0,0,0,1);
+  --text-muted: rgba(0,0,0,0.68);
+  --text-faint: rgba(0,0,0,0.25);
+  
+  --text-muted-inactive: rgba(0,0,0,0.4);
+  
+  --dropdown-color: rgba(230,230,230,1);
+  
+  --modal-boost: rgba(255,255,255,0.1);
+  
+  --background-modifier-hover: rgba(255,255,255,0.12);
+  --interactive-hover: rgba(255,255,255,0.5);
+  --interactive-normal: rgba(255,255,255,0.35);
+}
+body.mod-macos.is-translucent.theme-light {
+  --modal-boost: rgba(255,255,255,0.7);
+}
+
+/* base transparency */
+body {
+  --color-base-00: transparent;
+  --background-primary: transparent;
+  --background-primary-alt: transparent;
+  --background-secondary: transparent;
+  --background-secondary-alt: transparent !important;
+  --workspace-background-translucent: transparent;
+  --background-modifier-border: transparent;
+/* borders */
+  --divider-width: 0px !important;
+  --tab-divider-color: transparent;
+  --tab-outline-width: 0px;
+  --tab-outline-color: transparent;
+  --border-bottom-color: transparent !important;
+}
+
+/* keep transparency when window is unfocused */
+body:not(.is-focused) {
+  --color-base-00: transparent !important;
+  --background-primary: transparent !important;
+  --background-primary-alt: transparent !important;
+  --background-secondary: transparent !important;
+  --background-secondary-alt: transparent !important;
+  --workspace-background-translucent: transparent !important;
+}
+  
+/* containers */
+  /* app */
+body.obsidian-app::before {
+  content: "";
+  position: fixed;
+  inset: 0;  
+  z-index: -1;
+  pointer-events: none;
+  background-color: var(--glass-window);
+  backdrop-filter: var(--blur-window);
+  -webkit-backdrop-filter: var(--blur-window);
+}
+body:not(.is-focused).obsidian-app::before {
+  background-color: var(--glass-window) !important;
+  opacity: 1 !important;
+}
+  /* modal */
+.modal,
+.prompt,
+.hover-popover,
+[class*="suggestion-container"] {
+  background-color: var(--glass-modal);
+  backdrop-filter: var(--blur-overlay);
+  -webkit-backdrop-filter: var(--blur-overlay);
+  border: none;
+  border-bottom: 1px solid rgba(0,0,0,0.2);
+  border-top: 1px solid rgba(255,255,255,0.03);
+}
+    /* compensate for blur filter */
+body.mod-macos.is-translucent :is(
+  .modal,
+  .prompt,
+  .hover-popover,
+  [class*="suggestion-container"]
+)::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  clip-path: inherit;
+  background: var(--modal-boost);
+}
+  /* menu */
+.menu,
+.notice {
+  background-color: var(--glass-menu) !important;
+    backdrop-filter: var(--blur-overlay);
+  -webkit-backdrop-filter: var(--blur-overlay);
+  border: none;
+}
+  
+/* interactive elements*/
+  /* status bar */
+.status-bar {
+  background-color: var(--glass-modal);
+  backdrop-filter: var(--blur-overlay);
+  -webkit-backdrop-filter: var(--blur-overlay);
+}
+  /* input box */
+body :is(
+  textarea,
+  .multi-select-container,
+  input.metadata-input-text,
+  :is(.prompt-input, input
+  ):is(
+    [type='date'],
+    [type='datetime-local'],
+    [type='text'],
+    [type='search'],
+    [type='email'],
+    [type='password'],
+    [type='number']
+  )
+):not([type='color']) {
+  background-color: var(--glass-window);
+  backdrop-filter: var(--blur-overlay);
+  -webkit-backdrop-filter: var(--blur-overlay);
+}
+    /* focus */
+:is(
+  textarea,
+  .multi-select-container,
+  input:is(
+    .metadata-input-text,
+    [type])
+) :is(
+  :active,
+  :focus,
+  :focus-visible
+) {
+  background-color: var(--glass-modal);
+}
+  /* dropdown menu */
+.dropdown option {
+  background-color: var(--dropdown-color);
+}
+  /* tables */
+.table-cell-wrapper {
+  background-color: var(--glass-window);
+  overflow: hidden;
+  border: 1px solid var(--glass-menu) !important;
+}
+.table-editor th:first-child .table-cell-wrapper {
+  border-top-left-radius: 4px;
+}
+.table-editor th:last-child .table-cell-wrapper {
+  border-top-right-radius: 4px;
+}
+.table-editor tr:last-child td:first-child .table-cell-wrapper {
+  border-bottom-left-radius: 4px;
+}
+.table-editor tr:last-child td:last-child .table-cell-wrapper {
+  border-bottom-right-radius: 4px;
+}
+.markdown-source-view.mod-cm6 .cm-table-widget .table-row-btn {
+  overflow: hidden;
+  border-radius: 0 0 4px 4px;
+  background-color: var(--glass-window);
+}
+.markdown-source-view.mod-cm6 .cm-table-widget .table-col-btn {
+  overflow: hidden;
+  border-radius: 0 4px 4px 0;
+  background-color: var(--glass-window);
+}
+  /* canvas */
+.canvas-node-container {
+  background-color: var(--glass-modal);
+  backdrop-filter: var(--blur-overlay);
+  -webkit-backdrop-filter: var(--blur-overlay);
+  border: none;
+}

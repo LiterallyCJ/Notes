@@ -4,21 +4,21 @@
     "type": "split",
     "children": [
       {
-        "id": "fb705aa98725ab16",
+        "id": "ad86c4bd19168f96",
         "type": "tabs",
         "children": [
           {
-            "id": "041f8ec5031d8c45",
+            "id": "929f9e895df9c058",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Calculus II/2. Second Order ODEs 2.md",
+                "file": "Linear Algebra I/1. Complex Numbers 3.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "2. Second Order ODEs 2"
+              "title": "1. Complex Numbers 3"
             }
           }
         ]
@@ -41,7 +41,9 @@
               "type": "file-explorer",
               "state": {
                 "sortOrder": "alphabetical",
-                "autoReveal": false
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
               },
               "icon": "lucide-folder-closed",
               "title": "Files"
@@ -170,39 +172,39 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "041f8ec5031d8c45",
+  "active": "929f9e895df9c058",
   "lastOpenFiles": [
-    "Calculus II/2. Second Order ODEs 1.md",
-    "Calculus II/2. Second Order ODEs 2.md",
-    "Calculus II/1. First Order ODEs 2.md",
-    "Calculus II/1. First Order ODEs 1.md",
+    "Linear Algebra I/1. Complex Numbers 2.md",
+    "Linear Algebra I/1. Complex Numbers 1.md",
+    "Computational Mathematics/1. Linear Programming and the Simplex Method 1.md",
     "Computational Mathematics/1. Linear Programming and the Simplex Method 3.md",
     "Computational Mathematics/1. Linear Programming and the Simplex Method 2.md",
-    "Linear Algebra II/2. Fields and Vector Spaces 2.md",
-    "Linear Algebra II/2. Fields and Vector Spaces 3.md",
-    "Linear Algebra II/5. Determinants 1.md",
-    "Linear Algebra II/4. Linear Transformations 3.md",
-    "Linear Algebra II/4. Linear Transformations 2.md",
-    "Linear Algebra II/4. Linear Transformations 1.md",
-    "Linear Algebra II/3. Bases 2.md",
-    "Linear Algebra II/3. Bases 1.md",
-    "Linear Algebra II/2. Fields and Vector Spaces 1.md",
-    "Linear Algebra II/6. Diagonalisability 1.md",
-    "Linear Algebra II/6. Diagonalisability 2.md",
-    "Linear Algebra II/1. Groups 4.md",
-    "Linear Algebra II/1. Groups 3.md",
-    "Linear Algebra II/1. Groups 2.md",
-    "Linear Algebra II/1. Groups 1.md",
-    "Calculus I/6. Methods of integration 2.md",
     "Calculus I/6. Methods of integration 3.md",
-    "Calculus I/7. Indeterminate forms and Improper Integrals 2.md",
+    "Calculus I/6. Methods of integration 2.md",
     "Calculus I/7. Indeterminate Forms and Improper Integrals 1.md",
     "Calculus I/6. Methods of Integration 1.md",
+    "Calculus I/5. Integration 2.md",
+    "Calculus I/5. Integration 1.md",
+    "Calculus I/4. Curve Sketching 4.md",
+    "Calculus I/4. Curve Sketching 2.md",
+    "Calculus I/4. Curve Sketching 3.md",
+    "Calculus I/3. Differentiation 1.md",
+    "Calculus I/3. Differentiation 3.md",
+    "Calculus I/2. Limits 5.md",
+    "Calculus I/2. Limits 4.md",
+    "Calculus I/2. Limits 3.md",
+    "Calculus I/2. Limits 2.md",
+    "Calculus I/2. Limits 1.md",
+    "Calculus I/1. Functions 3.md",
+    "Calculus I/1. Functions 2.md",
+    "Calculus I/1. Functions 1.md",
+    "Linear Algebra II/1. Groups 4.md",
+    "Linear Algebra II/1. Groups 3.md",
+    "Untitled.base",
     "Computational Mathematics",
     "Calculus II",
     "Programming II",
     "Linear Algebra II",
-    "Untitled.base",
     "Untitled 2.base",
     "Untitled 1.base",
     "Pasted image 20251121135412.png",

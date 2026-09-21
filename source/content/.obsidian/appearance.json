@@ -1,6 +1,10 @@
 {
-  "cssTheme": "Catppuccin",
+  "cssTheme": "",
   "interfaceFontFamily": "Inter",
   "textFontFamily": "Inter",
-  "monospaceFontFamily": "Inter"
+  "monospaceFontFamily": "Inter",
+  "translucency": true,
+  "enabledCssSnippets": [
+    "transparent"
+  ]
 }
